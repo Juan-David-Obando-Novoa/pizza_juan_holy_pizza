@@ -1,0 +1,5 @@
+{
+  "name": "Pizza Master MVP",
+  "description": "A high-performance Pizza delivery web application built with React, Tailwind CSS, and Firebase, featuring a shopping cart with WhatsApp integration.",
+  "requestFramePermissions": []
+}
